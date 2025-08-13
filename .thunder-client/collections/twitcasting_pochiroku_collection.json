@@ -10,8 +10,14 @@
       "method": "GET",
       "sortNum": 10,
       "headers": [
-        { "name": "Authorization", "value": "Bearer {{TC_TOKEN}}" },
-        { "name": "X-Api-Version", "value": "2.0" }
+        {
+          "name": "Authorization",
+          "value": "Bearer {{TC_TOKEN}}"
+        },
+        {
+          "name": "X-Api-Version",
+          "value": "2.0"
+        }
       ]
     }
   ]
