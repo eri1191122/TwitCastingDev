@@ -9,3 +9,14 @@ __pycache__/
 # Node/venvなど将来拡張
 node_modules/
 venv/
+# ===== secrets / local only =====
+.env
+.thunder-client/environments/
+# runtime outputs
+logs/
+recordings/
+__pycache__/
+*.log
+*.tmp
+*.bak
+*.DS_Store
