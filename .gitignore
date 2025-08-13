@@ -1,0 +1,11 @@
+﻿# Logs, caches, IDE
+logs/
+.vscode/*
+!.vscode/settings.json
+*.log
+__pycache__/
+*.tmp
+*.bak
+# Node/venvなど将来拡張
+node_modules/
+venv/

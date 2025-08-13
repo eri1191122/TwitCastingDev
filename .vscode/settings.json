@@ -1,0 +1,9 @@
+﻿{
+  // 起動時にREADMEを開く（※ワークスペース設定で有効）
+  "workbench.startupEditor": "readme",
+  // 不意の上書きを減らす
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1200,
+  // 保存時フォーマット（将来Python/C#など追加前提）
+  "editor.formatOnSave": true
+}

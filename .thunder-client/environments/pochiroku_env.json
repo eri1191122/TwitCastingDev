@@ -1,0 +1,7 @@
+{
+  "name": "pochiroku_env",
+  "variables": [
+    { "name": "TC_TOKEN", "value": "" },
+    { "name": "TC_USER_ID", "value": "" }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "client": "Thunder Client",
+  "collectionName": "TwitCasting Pochiroku",
+  "dateExported": "2025-08-13T08:46:07+09:00",
+  "folders": [],
+  "requests": [
+    {
+      "name": "GET current_live (雛形)",
+      "url": "https://apiv2.twitcasting.tv/users/{{TC_USER_ID}}/current_live",
+      "method": "GET",
+      "sortNum": 10,
+      "headers": [
+        { "name": "Authorization", "value": "Bearer {{TC_TOKEN}}" },
+        { "name": "X-Api-Version", "value": "2.0" }
+      ]
+    }
+  ]
+}
