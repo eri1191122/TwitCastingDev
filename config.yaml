@@ -1,0 +1,16 @@
+targets: []  # GUIで追加
+fallback_order: ["browser_jit","api","oss"]  # 限定/グループ優先
+probe_window_sec: 30
+max_parallel: 3
+timeouts:
+  resolve_sec: 10
+  no_bytes_sec: 60
+  postprocess_sec: 120
+metrics:
+  hb: "logs/heartbeat.json"
+  history: "logs/record_history.jsonl"
+legal:
+  tos_notice: true
+  poll_limit_per_sec: 1
+security:
+  encrypt_cookies: true  # DPAPI前提。ログにCookie値は出さない
